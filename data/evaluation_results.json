@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "num_queries": 36,
+    "corpus_size": 17697,
+    "rrf_k": 60,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "labeling_note": "Provisional SQLite rule-verified pool judgments (not multi-annotator human labels). Evaluated fairly across identical corpus and raw multilingual queries."
+  },
+  "methods": [
+    {
+      "method": "keyword",
+      "precision_at_5": 0.2444,
+      "recall_at_5": 0.1038,
+      "ndcg_at_10": 0.2715,
+      "avg_latency_ms": 111.65,
+      "budget_satisfaction_rate": 0.8769
+    },
+    {
+      "method": "semantic",
+      "precision_at_5": 0.1444,
+      "recall_at_5": 0.072,
+      "ndcg_at_10": 0.19,
+      "avg_latency_ms": 83.68,
+      "budget_satisfaction_rate": 0.9538
+    },
+    {
+      "method": "hybrid",
+      "precision_at_5": 0.2556,
+      "recall_at_5": 0.1071,
+      "ndcg_at_10": 0.2894,
+      "avg_latency_ms": 145.08,
+      "budget_satisfaction_rate": 0.9385
+    }
+  ],
+  "by_language": [
+    {
+      "language": "English",
+      "method": "keyword",
+      "queries": 14,
+      "precision_at_5": 0.4571,
+      "recall_at_5": 0.1875,
+      "ndcg_at_10": 0.4872,
+      "avg_latency_ms": 138.78
+    },
+    {
+      "language": "English",
+      "method": "semantic",
+      "queries": 14,
+      "precision_at_5": 0.2857,
+      "recall_at_5": 0.1471,
+      "ndcg_at_10": 0.3413,
+      "avg_latency_ms": 105.54
+    },
+    {
+      "language": "English",
+      "method": "hybrid",
+      "queries": 14,
+      "precision_at_5": 0.4286,
+      "recall_at_5": 0.1757,
+      "ndcg_at_10": 0.4688,
+      "avg_latency_ms": 151.98
+    },
+    {
+      "language": "Hinglish",
+      "method": "keyword",
+      "queries": 11,
+      "precision_at_5": 0.2182,
+      "recall_at_5": 0.1012,
+      "ndcg_at_10": 0.2684,
+      "avg_latency_ms": 95.12
+    },
+    {
+      "language": "Hinglish",
+      "method": "semantic",
+      "queries": 11,
+      "precision_at_5": 0.0545,
+      "recall_at_5": 0.0376,
+      "ndcg_at_10": 0.0892,
+      "avg_latency_ms": 80.95
+    },
+    {
+      "language": "Hinglish",
+      "method": "hybrid",
+      "queries": 11,
+      "precision_at_5": 0.2364,
+      "recall_at_5": 0.1161,
+      "ndcg_at_10": 0.2781,
+      "avg_latency_ms": 146.88
+    },
+    {
+      "language": "Hindi",
+      "method": "keyword",
+      "queries": 11,
+      "precision_at_5": 0.0,
+      "recall_at_5": 0.0,
+      "ndcg_at_10": 0.0,
+      "avg_latency_ms": 93.64
+    },
+    {
+      "language": "Hindi",
+      "method": "semantic",
+      "queries": 11,
+      "precision_at_5": 0.0545,
+      "recall_at_5": 0.0109,
+      "ndcg_at_10": 0.0983,
+      "avg_latency_ms": 58.59
+    },
+    {
+      "language": "Hindi",
+      "method": "hybrid",
+      "queries": 11,
+      "precision_at_5": 0.0545,
+      "recall_at_5": 0.0109,
+      "ndcg_at_10": 0.0724,
+      "avg_latency_ms": 134.51
+    }
+  ]
+}

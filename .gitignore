@@ -1,0 +1,37 @@
+# Environment & Secrets
+.env
+.env.txt
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.tmp/
+.hf_cache/
+.pip_cache/
+
+# Data & Vector Stores (large datasets / generated artifacts)
+flipkart_com-ecommerce_sample.csv
+data/*.csv
+data/*.db
+data/*.json
+!data/eda_summary.json
+!data/evaluation_queries.csv
+!data/evaluation_results.json
+vector_store/
+*.faiss
+*.pkl
+*.npy
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+{
+  "raw_row_count": 20000,
+  "cleaned_row_count": 17697,
+  "duplicates_or_invalid_removed": 2303,
+  "unique_brands": 3405,
+  "unique_main_categories": 263,
+  "rated_products_count": 1730,
+  "valid_image_urls_count": 17694,
+  "price_min": 35.0,
+  "price_median": 550.0,
+  "price_mean": 2124.67,
+  "price_max": 571230.0,
+  "top_categories": {
+    "Clothing": 5628,
+    "Jewellery": 2986,
+    "Footwear": 1123,
+    "Automotive": 1009,
+    "Home Decor & Festive Needs": 819,
+    "Beauty and Personal Care": 701,
+    "Kitchen & Dining": 643,
+    "Mobiles & Accessories": 593,
+    "Computers": 573,
+    "Home Furnishing": 546,
+    "Watches": 530,
+    "Tools & Hardware": 332
+  },
+  "top_brands": {
+    "Allure Auto": 469,
+    "Regular": 302,
+    "Slim": 259,
+    "Voylla": 256,
+    "Karatcraft": 211,
+    "Black": 153,
+    "Speedwav": 140,
+    "White": 137,
+    "Radiant Bay": 132,
+    "BlueStone": 99,
+    "Pink": 86,
+    "Red": 84
+  },
+  "db_stats": {
+    "products_inserted": 17697,
+    "sellers_inserted": 15,
+    "offers_inserted": 53236
+  },
+  "embedding_stats": {
+    "num_vectors": 17697,
+    "embedding_dim": 384,
+    "elapsed_seconds": 0.1,
+    "index_path": "D:\\VYAPAAR_AI\\vector_store\\products.index"
+  }
+}
